@@ -446,13 +446,7 @@ Use the device information in your API requests. Device selection is done per-re
    adb devices
    ```
 
-4. Get Device Information (Device Name, Platform Name, Platform Version, Automation Name)
-   ```powershell
-   .\check_device.ps1
-   ```
-   This will show device_name, platform_version, and other details needed for API requests.
-
-5. Test Endpoints
+4. Test Endpoints
    - Use the device information from step 4 in your API requests
    - Device selection is done per-request in the JSON body
 
