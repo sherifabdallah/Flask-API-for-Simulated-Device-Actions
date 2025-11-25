@@ -36,7 +36,7 @@ When building this API, I considered several approaches:
 ### Project Structure
 
 ```
-Projecx-Flask-API-for-Simulated-Device-Actions/
+Flask-API-for-Simulated-Device-Actions/
 ├── app/
 │   ├── __init__.py              # Flask app factory
 │   ├── routes/
@@ -245,8 +245,8 @@ Once ADB is installed, you can:
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/sherifabdallah/Projecx-Flask-API-for-Simulated-Device-Actions
-cd Projecx-Flask-API-for-Simulated-Device-Actions
+git clone https://github.com/sherifabdallah/Flask-API-for-Simulated-Device-Actions
+cd Flask-API-for-Simulated-Device-Actions
 ```
 
 ### 2. Create Virtual Environment
